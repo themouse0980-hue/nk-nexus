@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#071330" />
+  <meta name="theme-color" content="#080c09" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -19,46 +19,48 @@
     }
 
     :root {
-      --bg-base: #050d24;
+      --bg-base: #070a08;
       --bg-spotlight:
-        radial-gradient(ellipse 90% 45% at 50% 8%, rgba(56, 189, 248, 0.24), transparent 70%),
-        radial-gradient(ellipse 75% 40% at 50% 55%, rgba(245, 183, 0, 0.14), transparent 72%),
-        linear-gradient(180deg, #091b47 0%, #06112e 48%, #04091a 100%);
+        radial-gradient(ellipse 88% 36% at 50% 8%, rgba(245, 183, 0, 0.16), transparent 72%),
+        radial-gradient(ellipse 75% 42% at 50% 52%, rgba(74, 93, 35, 0.18), transparent 75%),
+        linear-gradient(180deg, #0d120e 0%, #080c09 52%, #050706 100%);
       --accent: #f5b700;
-      --accent-soft: rgba(245, 183, 0, 0.18);
-      --accent-border: rgba(245, 183, 0, 0.72);
-      --accent-glow: rgba(245, 183, 0, 0.25);
+      --accent-soft: rgba(245, 183, 0, 0.16);
+      --accent-border: rgba(245, 183, 0, 0.45);
+      --accent-glow: rgba(245, 183, 0, 0.22);
       --text-main: #ffffff;
-      --text-sub: #e6eefc;
-      --text-muted: #b8c7e6;
-      --surface-1: rgba(7, 18, 48, 0.56);
-      --surface-2: rgba(10, 24, 62, 0.72);
-      --surface-hover: rgba(14, 34, 84, 0.82);
-      --surface-border: rgba(245, 183, 0, 0.52);
-      --logo-tile-bg: rgba(6, 15, 40, 0.88);
-      --modal-bg: rgba(8, 20, 52, 0.97);
-      --text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
+      --text-sub: #d9dfd6;
+      --text-muted: #98a397;
+      --surface-1: rgba(16, 22, 17, 0.84);
+      --surface-2: rgba(22, 30, 23, 0.92);
+      --surface-hover: rgba(31, 42, 32, 0.96);
+      --surface-border: rgba(255, 255, 255, 0.09);
+      --logo-tile-bg: rgba(10, 14, 11, 0.94);
+      --modal-bg: rgba(13, 18, 14, 0.98);
+      --pill-bg: rgba(255, 255, 255, 0.07);
+      --text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
     }
 
     body.light-mode {
-      --bg-base: #eef4ff;
+      --bg-base: #f4f3ec;
       --bg-spotlight:
-        radial-gradient(ellipse 85% 42% at 50% 10%, rgba(37, 99, 235, 0.16), transparent 72%),
-        linear-gradient(180deg, #f5f8ff 0%, #eaf1ff 58%, #dce7fc 100%);
+        radial-gradient(ellipse 85% 40% at 50% 10%, rgba(180, 125, 0, 0.14), transparent 72%),
+        linear-gradient(180deg, #f8f7f1 0%, #f2f0e6 58%, #e8e5d8 100%);
       --accent: #9a5b00;
       --accent-soft: rgba(154, 91, 0, 0.14);
-      --accent-border: rgba(154, 91, 0, 0.45);
-      --accent-glow: rgba(154, 91, 0, 0.16);
-      --text-main: #101828;
-      --text-sub: #293548;
-      --text-muted: #526075;
-      --surface-1: rgba(255, 255, 255, 0.76);
-      --surface-2: rgba(255, 255, 255, 0.88);
-      --surface-hover: rgba(255, 252, 242, 0.96);
-      --surface-border: rgba(154, 91, 0, 0.28);
+      --accent-border: rgba(154, 91, 0, 0.38);
+      --accent-glow: rgba(154, 91, 0, 0.14);
+      --text-main: #151815;
+      --text-sub: #353d34;
+      --text-muted: #626b61;
+      --surface-1: rgba(255, 255, 252, 0.86);
+      --surface-2: rgba(255, 255, 252, 0.94);
+      --surface-hover: rgba(255, 251, 240, 0.99);
+      --surface-border: rgba(21, 24, 21, 0.11);
       --logo-tile-bg: rgba(255, 255, 255, 0.96);
-      --modal-bg: rgba(252, 254, 255, 0.99);
-      --text-shadow: 0 1px 4px rgba(255, 255, 255, 0.8);
+      --modal-bg: rgba(255, 254, 250, 0.99);
+      --pill-bg: rgba(21, 24, 21, 0.06);
+      --text-shadow: none;
     }
 
     html {
@@ -99,13 +101,13 @@
       border-radius: 999px;
       background: var(--surface-2);
       color: var(--text-main);
-      border: 1px solid var(--accent-border);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid var(--surface-border);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
       touch-action: manipulation;
       transition: transform 0.16s ease, border-color 0.2s ease, background 0.2s ease;
     }
@@ -132,18 +134,18 @@
     }
 
     .nk-badge {
-      width: 104px;
-      height: 104px;
+      width: 92px;
+      height: 92px;
       margin: 0 auto 12px;
       border-radius: 50%;
       background: var(--surface-2);
-      border: 2.5px solid var(--accent);
+      border: 2px solid var(--accent-border);
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 4px;
+      padding: 3px;
       overflow: hidden;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.65), 0 0 28px rgba(56, 189, 248, 0.35), 0 0 18px var(--accent-glow);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55), 0 0 24px var(--accent-glow);
       animation: nkFloatY 3.4s ease-in-out infinite;
       will-change: transform;
     }
@@ -167,9 +169,9 @@
     .header h1 {
       font-size: 22px;
       font-weight: 800;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.25px;
       color: var(--text-main);
-      margin-bottom: 6px;
+      margin-bottom: 5px;
       text-shadow: var(--text-shadow);
     }
 
@@ -177,58 +179,33 @@
       color: var(--accent);
     }
 
-    .tagline-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .tagline-line {
-      height: 2px;
-      width: 28px;
-      border-radius: 999px;
-      background: linear-gradient(90deg, transparent, var(--accent));
-    }
-
-    .tagline-line.right {
-      background: linear-gradient(90deg, var(--accent), transparent);
-    }
-
     .header p {
       font-size: 11px;
       letter-spacing: 1.3px;
       color: var(--text-sub);
       text-transform: uppercase;
-      font-weight: 700;
-      text-shadow: var(--text-shadow);
+      font-weight: 600;
     }
 
     .focus-chip {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      margin-top: 10px;
-      padding: 5px 14px;
+      margin-top: 9px;
+      padding: 5px 13px;
       border-radius: 999px;
       font-size: 11px;
-      font-weight: 700;
-      color: var(--text-main);
-      background: rgba(6, 15, 42, 0.78);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border: 1px solid var(--accent-border);
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
-    }
-
-    body.light-mode .focus-chip {
-      background: rgba(255, 255, 255, 0.85);
-      color: var(--text-main);
+      font-weight: 600;
+      color: var(--text-sub);
+      background: var(--surface-1);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid var(--surface-border);
     }
 
     .focus-chip-dot {
-      width: 7px;
-      height: 7px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       background: var(--accent);
     }
@@ -250,19 +227,19 @@
       border-radius: 18px;
       text-decoration: none;
       background: var(--surface-1);
-      border: 1.5px solid var(--surface-border);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid var(--surface-border);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       color: var(--text-main);
       cursor: pointer;
       touch-action: manipulation;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
       transition: transform 0.16s ease, border-color 0.2s ease, background 0.2s ease;
     }
 
     .banner-card:hover {
       background: var(--surface-hover);
-      border-color: var(--accent);
+      border-color: var(--accent-border);
     }
 
     .banner-card:active {
@@ -277,23 +254,27 @@
     }
 
     .banner-icon-box {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      background: rgba(14, 116, 224, 0.25);
-      border: 1.5px solid #38bdf8;
-      color: #ffffff;
-      font-size: 18px;
+      background: var(--surface-2);
+      border: 1px solid var(--surface-border);
+      color: var(--text-main);
+      font-size: 17px;
+    }
+
+    .banner-icon-box.telegram-accent {
+      color: #38bdf8;
+      border-color: rgba(56, 189, 248, 0.28);
     }
 
     .banner-icon-box.share-accent {
-      background: rgba(14, 116, 224, 0.25);
-      border-color: #38bdf8;
-      color: #67e8f9;
+      color: var(--accent);
+      border-color: var(--accent-border);
     }
 
     .banner-text-wrap {
@@ -306,16 +287,15 @@
 
     .banner-title {
       font-size: 13.5px;
-      font-weight: 800;
-      letter-spacing: 0.25px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
       color: var(--text-main);
-      text-shadow: var(--text-shadow);
     }
 
     .banner-sub {
       font-size: 11px;
       font-weight: 600;
-      color: var(--text-sub);
+      color: var(--text-muted);
       display: flex;
       align-items: center;
       gap: 6px;
@@ -330,8 +310,8 @@
     }
 
     .banner-arrow {
-      font-size: 16px;
-      color: var(--text-main);
+      font-size: 15px;
+      color: var(--text-muted);
       flex-shrink: 0;
       transition: transform 0.16s ease, color 0.16s ease;
     }
@@ -352,7 +332,7 @@
       top: 50%;
       transform: translateY(-50%);
       font-size: 14px;
-      color: var(--text-sub);
+      color: var(--text-muted);
       pointer-events: none;
     }
 
@@ -360,14 +340,14 @@
       width: 100%;
       padding: 12px 40px 12px 40px;
       border-radius: 16px;
-      border: 1.5px solid var(--surface-border);
+      border: 1px solid var(--surface-border);
       background: var(--surface-1);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       color: var(--text-main);
       font-size: 14px;
       outline: none;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
       transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
     }
 
@@ -377,8 +357,8 @@
 
     .search-input:focus {
       background: var(--surface-2);
-      border-color: var(--accent);
-      box-shadow: 0 6px 22px rgba(0, 0, 0, 0.45), 0 0 14px var(--accent-glow);
+      border-color: var(--accent-border);
+      box-shadow: 0 6px 22px rgba(0, 0, 0, 0.38), 0 0 14px var(--accent-glow);
     }
 
     .clear-btn {
@@ -411,11 +391,11 @@
       border-radius: 16px;
       text-decoration: none;
       background: var(--surface-2);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border: 1.5px solid var(--accent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--accent-border);
       color: var(--text-main);
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45), 0 0 14px var(--accent-glow);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), 0 0 12px var(--accent-glow);
       touch-action: manipulation;
       transition: transform 0.16s ease, background 0.2s ease;
     }
@@ -431,20 +411,32 @@
     .resume-left {
       display: flex;
       align-items: center;
-      gap: 9px;
+      gap: 8px;
       min-width: 0;
     }
 
     .resume-pill {
       font-size: 9.5px;
       font-weight: 800;
-      padding: 3px 9px;
+      padding: 3px 8px;
       border-radius: 999px;
       background: var(--accent);
       color: #111111;
       flex-shrink: 0;
       text-transform: uppercase;
       letter-spacing: 0.4px;
+    }
+
+    .streak-pill {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      color: var(--text-sub);
+      border: 1px solid var(--surface-border);
+      flex-shrink: 0;
+      white-space: nowrap;
     }
 
     .resume-text {
@@ -463,10 +455,11 @@
       flex-shrink: 0;
     }
 
+    /* Video-inspired 2-column dark-olive glass cards */
     .grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 13px;
+      gap: 12px;
     }
 
     .card {
@@ -474,78 +467,110 @@
       text-decoration: none;
       color: var(--text-main);
       background: var(--surface-1);
-      backdrop-filter: blur(7px);
-      -webkit-backdrop-filter: blur(7px);
-      border: 1.5px solid var(--surface-border);
-      border-radius: 22px;
-      padding: 20px 12px 16px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--surface-border);
+      border-radius: 20px;
+      padding: 13px 12px 13px;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 128px;
       touch-action: manipulation;
       cursor: pointer;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
       transition: transform 0.16s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
     }
 
     .card:hover {
       transform: translateY(-2px);
       background: var(--surface-hover);
-      border-color: var(--accent);
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55), 0 0 16px var(--accent-glow);
+      border-color: var(--accent-border);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45), 0 0 16px var(--accent-glow);
     }
 
     .card:active {
-      transform: scale(0.965);
+      transform: scale(0.97);
     }
 
     .card.hidden {
       display: none;
     }
 
-    .card.is-recent {
-      border-color: var(--accent);
+    .card.is-recent,
+    .card.is-pinned {
+      border-color: var(--accent-border);
     }
 
-    .card.is-pinned {
-      border-color: var(--accent);
+    .card-top-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .logo-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--logo-tile-bg);
+      border: 1px solid var(--surface-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    .logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 9px;
+    }
+
+    .library-icon-text {
+      font-size: 22px;
+      line-height: 1;
+    }
+
+    .card-top-actions {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
     }
 
     .recent-badge {
       display: none;
-      position: absolute;
-      top: 9px;
-      left: 10px;
-      z-index: 4;
-      padding: 2px 7px;
+      padding: 3px 7px;
       border-radius: 999px;
       background: #16a34a;
       color: #ffffff;
-      font-size: 9px;
+      font-size: 8.5px;
       font-weight: 800;
       letter-spacing: 0.4px;
       text-transform: uppercase;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+      line-height: 1.1;
     }
 
     .card.is-recent .recent-badge {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
     }
 
     .pin-btn {
-      position: absolute;
-      top: 8px;
-      right: 8px;
-      z-index: 5;
       width: 28px;
       height: 28px;
       border-radius: 50%;
-      border: 1.5px solid var(--accent-border);
+      border: 1px solid var(--surface-border);
       background: var(--surface-2);
-      color: var(--accent);
-      font-size: 14px;
+      color: var(--text-muted);
+      font-size: 13px;
       line-height: 1;
       display: flex;
       align-items: center;
@@ -553,6 +578,11 @@
       cursor: pointer;
       touch-action: manipulation;
       transition: transform 0.15s ease, color 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+    }
+
+    .pin-btn:hover {
+      border-color: var(--accent-border);
+      color: var(--accent);
     }
 
     .pin-btn:active {
@@ -563,53 +593,59 @@
       color: #111111;
       border-color: var(--accent);
       background: var(--accent);
-      box-shadow: 0 0 12px var(--accent-glow);
+      box-shadow: 0 0 10px var(--accent-glow);
     }
 
-    .logo-box {
-      width: 64px;
-      height: 64px;
-      border-radius: 18px;
-      background: var(--logo-tile-bg);
-      border: 1.5px solid var(--accent-border);
+    .card-body-row {
       display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 6px;
-      overflow: hidden;
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
-    }
-
-    .logo-img {
+      flex-direction: column;
+      gap: 6px;
       width: 100%;
-      height: 100%;
-      object-fit: contain;
-      border-radius: 11px;
-    }
-
-    .library-icon-text {
-      font-size: 26px;
-      line-height: 1;
+      text-align: left;
     }
 
     .platform-name {
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 800;
-      letter-spacing: 0.25px;
-      text-align: center;
+      letter-spacing: 0.2px;
       color: var(--text-main);
       line-height: 1.25;
-      text-shadow: var(--text-shadow);
     }
 
-    .server-count-text {
-      font-size: 11px;
+    .card-meta-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 10px;
       font-weight: 700;
+      background: var(--pill-bg);
       color: var(--text-muted);
-      text-align: center;
+      border: 1px solid var(--surface-border);
     }
 
-    .card.has-servers .server-count-text {
+    .card.has-servers .status-pill {
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+    }
+
+    .card-arrow-mini {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--text-muted);
+    }
+
+    .card:hover .card-arrow-mini {
       color: var(--accent);
     }
 
@@ -620,9 +656,9 @@
       margin-top: 10px;
       border-radius: 16px;
       background: var(--surface-1);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border: 1.5px solid var(--surface-border);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--surface-border);
       font-size: 13.5px;
       color: var(--text-sub);
     }
@@ -636,16 +672,16 @@
       padding: 13px 15px;
       border-radius: 16px;
       background: var(--surface-1);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border: 1.5px solid var(--surface-border);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--surface-border);
       text-align: center;
     }
 
     .footer-note p {
       font-size: 11.5px;
       line-height: 1.55;
-      color: var(--text-sub);
+      color: var(--text-muted);
     }
 
     .footer-note strong {
@@ -656,7 +692,7 @@
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.78);
+      background: rgba(0, 0, 0, 0.75);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       display: none;
@@ -676,10 +712,12 @@
       max-height: 88vh;
       overflow-y: auto;
       background: var(--modal-bg);
-      border: 1.5px solid var(--accent-border);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--accent-border);
       border-radius: 22px;
       padding: 18px 16px 16px;
-      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.72), 0 0 22px var(--accent-glow);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.65), 0 0 20px var(--accent-glow);
       animation: popIn 0.18s ease;
     }
 
@@ -700,7 +738,7 @@
       justify-content: space-between;
       margin-bottom: 12px;
       padding-bottom: 11px;
-      border-bottom: 1px solid rgba(245, 183, 0, 0.25);
+      border-bottom: 1px solid var(--surface-border);
     }
 
     .modal-title-wrap {
@@ -747,7 +785,7 @@
       width: 32px;
       height: 32px;
       border-radius: 50%;
-      border: 1px solid var(--accent-border);
+      border: 1px solid var(--surface-border);
       background: var(--surface-1);
       color: var(--text-main);
       font-size: 18px;
@@ -808,21 +846,21 @@
       padding: 11px 12px;
       border-radius: 14px;
       background: var(--surface-1);
-      border: 1px solid var(--accent-border);
+      border: 1px solid var(--surface-border);
       color: var(--text-main);
       min-width: 0;
       transition: background 0.16s ease, border-color 0.16s ease;
     }
 
     .server-link.last-server {
-      border-color: var(--accent);
+      border-color: var(--accent-border);
       background: var(--accent-soft);
     }
 
     .server-link:hover,
     .server-link:active {
       background: var(--surface-hover);
-      border-color: var(--accent);
+      border-color: var(--accent-border);
     }
 
     .server-left {
@@ -899,13 +937,13 @@
       padding: 14px 10px;
       border-radius: 14px;
       background: var(--surface-1);
-      border: 1px solid var(--accent-border);
+      border: 1px solid var(--surface-border);
     }
 
     .manage-box {
       margin-top: 14px;
       padding-top: 12px;
-      border-top: 1px solid rgba(245, 183, 0, 0.25);
+      border-top: 1px solid var(--surface-border);
     }
 
     .manage-heading {
@@ -921,7 +959,7 @@
       width: 100%;
       padding: 9px 12px;
       border-radius: 12px;
-      border: 1px solid var(--accent-border);
+      border: 1px solid var(--surface-border);
       background: var(--surface-1);
       color: var(--text-main);
       font-size: 12.5px;
@@ -930,7 +968,7 @@
     }
 
     .manage-input:focus {
-      border-color: var(--accent);
+      border-color: var(--accent-border);
     }
 
     .manage-input::placeholder {
@@ -965,7 +1003,7 @@
       flex: 1;
       padding: 7px 10px;
       border-radius: 10px;
-      border: 1px solid var(--accent-border);
+      border: 1px solid var(--surface-border);
       background: var(--surface-1);
       color: var(--text-sub);
       font-size: 11px;
@@ -984,7 +1022,7 @@
       width: 100%;
       padding: 10px 12px;
       border-radius: 12px;
-      border: 1px solid var(--accent-border);
+      border: 1px solid var(--surface-border);
       background: var(--surface-1);
       color: var(--text-main);
       font-size: 13px;
@@ -993,7 +1031,7 @@
     }
 
     .lib-search:focus {
-      border-color: var(--accent);
+      border-color: var(--accent-border);
     }
 
     .lib-search::placeholder {
@@ -1010,7 +1048,7 @@
     .lib-chip {
       padding: 5px 11px;
       border-radius: 999px;
-      border: 1px solid var(--accent-border);
+      border: 1px solid var(--surface-border);
       background: var(--surface-1);
       color: var(--text-sub);
       font-size: 11px;
@@ -1040,16 +1078,16 @@
       padding: 10px 16px;
       border-radius: 999px;
       background: var(--surface-2);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 1.5px solid var(--accent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--accent-border);
       color: var(--text-main);
       font-size: 12.5px;
       font-weight: 600;
       text-align: center;
       opacity: 0;
       pointer-events: none;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
       transition: opacity 0.22s ease, transform 0.22s ease;
       z-index: 50;
     }
@@ -1080,11 +1118,7 @@
         <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/nk-logo.png" alt="𝐍𝐊 𝐏𝐀𝐓𝐇𝐒𝐇𝐀𝐋𝐀 Logo" />
       </div>
       <h1>𝐖𝐄𝐋𝐂𝐎𝐌𝐄 𝐓𝐎 <span>𝐍𝐊 𝐏𝐀𝐓𝐇𝐒𝐇𝐀𝐋𝐀</span></h1>
-      <div class="tagline-row">
-        <span class="tagline-line" aria-hidden="true"></span>
-        <p>Education Must Be Free For Everyone</p>
-        <span class="tagline-line right" aria-hidden="true"></span>
-      </div>
+      <p>Education Must Be Free For Everyone</p>
       <div class="focus-chip">
         <span class="focus-chip-dot"></span>
         <span>𝐍𝐊 𝐏𝐀𝐓𝐇𝐒𝐇𝐀𝐋𝐀 Self Study Desk • Free Access</span>
@@ -1094,7 +1128,7 @@
     <div class="banner-stack">
       <a href="https://t.me/+ci3EnMDrgswxMjc1" target="_blank" rel="noopener noreferrer" class="banner-card">
         <div class="banner-left">
-          <div class="banner-icon-box">
+          <div class="banner-icon-box telegram-accent">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M21.944 4.506a1.5 1.5 0 0 0-1.607-.246L3.168 11.12a1.5 1.5 0 0 0 .14 2.836l3.67 1.18 1.42 4.54a1.5 1.5 0 0 0 2.576.53l2.06-2.25 3.99 2.94a1.5 1.5 0 0 0 2.373-.91l2.62-13.5a1.5 1.5 0 0 0-.071-1.452zM8.32 14.37l9.42-6.58-7.43 8.12-.33 2.82-1.66-4.36z"/>
             </svg>
@@ -1128,7 +1162,7 @@
         type="text"
         id="platformSearch"
         class="search-input"
-        placeholder="Search platforms..."
+        placeholder="Search platforms, exams, or resource..."
         autocomplete="off"
       />
       <button type="button" id="clearSearch" class="clear-btn" aria-label="Clear search">×</button>
@@ -1138,169 +1172,314 @@
       <div class="resume-left">
         <span class="resume-pill">Continue</span>
         <span id="resumeText" class="resume-text">𝐏𝐀𝐑𝐌𝐀𝐑 𝐀𝐂𝐀𝐃𝐄𝐌𝐘 • Server 1</span>
+        <span id="streakBadge" class="streak-pill">🔥 Day 1</span>
       </div>
       <span class="resume-go">Open →</span>
     </a>
 
     <div class="grid" id="platformGrid">
-      <a href="#selectionway" class="card" data-platform="selectionway" data-name="selection way">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="selectionway" title="Pin platform" aria-label="Pin Selection Way">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/selectionway.png" alt="𝐒𝐄𝐋𝐄𝐂𝐓𝐈𝐎𝐍 𝐖𝐀𝐘" class="logo-img" />
+      <a href="#selectionway" class="card" data-platform="selectionway" data-name="selection way exam prep">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/selectionway.png" alt="𝐒𝐄𝐋𝐄𝐂𝐓𝐈𝐎𝐍 𝐖𝐀𝐘" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="selectionway" title="Pin platform" aria-label="Pin Selection Way">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐒𝐄𝐋𝐄𝐂𝐓𝐈𝐎𝐍 𝐖𝐀𝐘</span>
-        <span class="server-count-text" data-server-count="selectionway"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐒𝐄𝐋𝐄𝐂𝐓𝐈𝐎𝐍 𝐖𝐀𝐘</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="selectionway"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#rwa" class="card" data-platform="rwa" data-name="rwa rojgar with ankit coming soon">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="rwa" title="Pin platform" aria-label="Pin RWA">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/rwa.png" alt="𝐑𝐖𝐀" class="logo-img" />
+      <a href="#rwa" class="card" data-platform="rwa" data-name="rwa rojgar with ankit coming soon government jobs">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/rwa.png" alt="𝐑𝐖𝐀" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="rwa" title="Pin platform" aria-label="Pin RWA">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐑𝐖𝐀</span>
-        <span class="server-count-text" data-server-count="rwa"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐑𝐖𝐀</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="rwa"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#pw" class="card" data-platform="pw" data-name="pw physics wallah">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="pw" title="Pin platform" aria-label="Pin PW">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/pw.png" alt="𝐏𝐖" class="logo-img" />
+      <a href="#pw" class="card" data-platform="pw" data-name="pw physics wallah jee neet">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/pw.png" alt="𝐏𝐖" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="pw" title="Pin platform" aria-label="Pin PW">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐏𝐖</span>
-        <span class="server-count-text" data-server-count="pw"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐏𝐖</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="pw"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#kgs" class="card" data-platform="kgs" data-name="kgs khan global studies">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="kgs" title="Pin platform" aria-label="Pin KGS">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/kgs.png" alt="𝐊𝐆𝐒" class="logo-img" />
+      <a href="#kgs" class="card" data-platform="kgs" data-name="kgs khan global studies general prep">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/kgs.png" alt="𝐊𝐆𝐒" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="kgs" title="Pin platform" aria-label="Pin KGS">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐊𝐆𝐒</span>
-        <span class="server-count-text" data-server-count="kgs"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐊𝐆𝐒</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="kgs"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#parmar" class="card" data-platform="parmar" data-name="parmar academy ssc toppers 5.0">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="parmar" title="Pin platform" aria-label="Pin Parmar Academy">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/parmar.png" alt="𝐏𝐀𝐑𝐌𝐀𝐑 𝐀𝐂𝐀𝐃𝐄𝐌𝐘" class="logo-img" />
+      <a href="#parmar" class="card" data-platform="parmar" data-name="parmar academy ssc toppers 5.0 gk">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/parmar.png" alt="𝐏𝐀𝐑𝐌𝐀𝐑 𝐀𝐂𝐀𝐃𝐄𝐌𝐘" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="parmar" title="Pin platform" aria-label="Pin Parmar Academy">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐏𝐀𝐑𝐌𝐀𝐑 𝐀𝐂𝐀𝐃𝐄𝐌𝐘</span>
-        <span class="server-count-text" data-server-count="parmar"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐏𝐀𝐑𝐌𝐀𝐑 𝐀𝐂𝐀𝐃𝐄𝐌𝐘</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="parmar"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#sciencemagnet" class="card" data-platform="sciencemagnet" data-name="science magnet">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="sciencemagnet" title="Pin platform" aria-label="Pin Science Magnet">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/sciencemagnet.png" alt="𝐒𝐂𝐈𝐄𝐍𝐂𝐄 𝐌𝐀𝐆𝐍𝐄𝐓" class="logo-img" />
+      <a href="#sciencemagnet" class="card" data-platform="sciencemagnet" data-name="science magnet railway science">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/sciencemagnet.png" alt="𝐒𝐂𝐈𝐄𝐍𝐂𝐄 𝐌𝐀𝐆𝐍𝐄𝐓" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="sciencemagnet" title="Pin platform" aria-label="Pin Science Magnet">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐒𝐂𝐈𝐄𝐍𝐂𝐄 𝐌𝐀𝐆𝐍𝐄𝐓</span>
-        <span class="server-count-text" data-server-count="sciencemagnet"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐒𝐂𝐈𝐄𝐍𝐂𝐄 𝐌𝐀𝐆𝐍𝐄𝐓</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="sciencemagnet"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
       <a href="#vidyagram" class="card" data-platform="vidyagram" data-name="vidyagram coming soon">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="vidyagram" title="Pin platform" aria-label="Pin Vidyagram">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/vidyagram.png" alt="𝐕𝐈𝐃𝐘𝐀𝐆𝐑𝐀𝐌" class="logo-img" />
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/vidyagram.png" alt="𝐕𝐈𝐃𝐘𝐀𝐆𝐑𝐀𝐌" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="vidyagram" title="Pin platform" aria-label="Pin Vidyagram">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐕𝐈𝐃𝐘𝐀𝐆𝐑𝐀𝐌</span>
-        <span class="server-count-text" data-server-count="vidyagram"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐕𝐈𝐃𝐘𝐀𝐆𝐑𝐀𝐌</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="vidyagram"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#yesofficer" class="card" data-platform="yesofficer" data-name="yes officer">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="yesofficer" title="Pin platform" aria-label="Pin Yes Officer">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/yesofficer.png" alt="𝐘𝐄𝐒 𝐎𝐅𝐅𝐈𝐂𝐄𝐑" class="logo-img" />
+      <a href="#yesofficer" class="card" data-platform="yesofficer" data-name="yes officer banking">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/yesofficer.png" alt="𝐘𝐄𝐒 𝐎𝐅𝐅𝐈𝐂𝐄𝐑" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="yesofficer" title="Pin platform" aria-label="Pin Yes Officer">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐘𝐄𝐒 𝐎𝐅𝐅𝐈𝐂𝐄𝐑</span>
-        <span class="server-count-text" data-server-count="yesofficer"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐘𝐄𝐒 𝐎𝐅𝐅𝐈𝐂𝐄𝐑</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="yesofficer"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#missionjeet" class="card" data-platform="missionjeet" data-name="mission jeet mission cheat">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="missionjeet" title="Pin platform" aria-label="Pin Mission Jeet">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/missionjeet.png" alt="𝐌𝐈𝐒𝐒𝐈𝐎𝐍 𝐉𝐄𝐄𝐓" class="logo-img" />
+      <a href="#missionjeet" class="card" data-platform="missionjeet" data-name="mission jeet mission cheat revision batches">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/missionjeet.png" alt="𝐌𝐈𝐒𝐒𝐈𝐎𝐍 𝐉𝐄𝐄𝐓" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="missionjeet" title="Pin platform" aria-label="Pin Mission Jeet">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐌𝐈𝐒𝐒𝐈𝐎𝐍 𝐉𝐄𝐄𝐓</span>
-        <span class="server-count-text" data-server-count="missionjeet"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐌𝐈𝐒𝐒𝐈𝐎𝐍 𝐉𝐄𝐄𝐓</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="missionjeet"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#nexttoppers" class="card" data-platform="nexttoppers" data-name="next toppers next topper">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="nexttoppers" title="Pin platform" aria-label="Pin Next Toppers">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/nexttoppers.png" alt="𝐍𝐄𝐗𝐓 𝐓𝐎𝐏𝐏𝐄𝐑𝐒" class="logo-img" />
+      <a href="#nexttoppers" class="card" data-platform="nexttoppers" data-name="next toppers next topper rank booster">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/nexttoppers.png" alt="𝐍𝐄𝐗𝐓 𝐓𝐎𝐏𝐏𝐄𝐑𝐒" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="nexttoppers" title="Pin platform" aria-label="Pin Next Toppers">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐍𝐄𝐗𝐓 𝐓𝐎𝐏𝐏𝐄𝐑𝐒</span>
-        <span class="server-count-text" data-server-count="nexttoppers"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐍𝐄𝐗𝐓 𝐓𝐎𝐏𝐏𝐄𝐑𝐒</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="nexttoppers"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#eduteria" class="card" data-platform="eduteria" data-name="eduteria edu teria">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="eduteria" title="Pin platform" aria-label="Pin Edu Teria">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/eduteria.png" alt="𝐄𝐃𝐔 𝐓𝐄𝐑𝐈𝐀" class="logo-img" />
+      <a href="#eduteria" class="card" data-platform="eduteria" data-name="eduteria edu teria current affairs">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/eduteria.png" alt="𝐄𝐃𝐔 𝐓𝐄𝐑𝐈𝐀" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="eduteria" title="Pin platform" aria-label="Pin Edu Teria">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐄𝐃𝐔 𝐓𝐄𝐑𝐈𝐀</span>
-        <span class="server-count-text" data-server-count="eduteria"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐄𝐃𝐔 𝐓𝐄𝐑𝐈𝐀</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="eduteria"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#futurekul" class="card" data-platform="futurekul" data-name="futurekul future kul">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="futurekul" title="Pin platform" aria-label="Pin Futurekul">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/futurekul.png" alt="𝐅𝐔𝐓𝐔𝐑𝐄𝐊𝐔𝐋" class="logo-img" />
+      <a href="#futurekul" class="card" data-platform="futurekul" data-name="futurekul future kul courses">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/futurekul.png" alt="𝐅𝐔𝐓𝐔𝐑𝐄𝐊𝐔𝐋" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="futurekul" title="Pin platform" aria-label="Pin Futurekul">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐅𝐔𝐓𝐔𝐑𝐄𝐊𝐔𝐋</span>
-        <span class="server-count-text" data-server-count="futurekul"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐅𝐔𝐓𝐔𝐑𝐄𝐊𝐔𝐋</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="futurekul"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#unacademy" class="card" data-platform="unacademy" data-name="unacademy">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="unacademy" title="Pin platform" aria-label="Pin Unacademy">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/unacademy.png" alt="𝐔𝐍𝐀𝐂𝐀𝐃𝐄𝐌𝐘" class="logo-img" />
+      <a href="#unacademy" class="card" data-platform="unacademy" data-name="unacademy live classes">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/unacademy.png" alt="𝐔𝐍𝐀𝐂𝐀𝐃𝐄𝐌𝐘" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="unacademy" title="Pin platform" aria-label="Pin Unacademy">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐔𝐍𝐀𝐂𝐀𝐃𝐄𝐌𝐘</span>
-        <span class="server-count-text" data-server-count="unacademy"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐔𝐍𝐀𝐂𝐀𝐃𝐄𝐌𝐘</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="unacademy"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
-      <a href="#careerwill" class="card" data-platform="careerwill" data-name="careerwill career will">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="careerwill" title="Pin platform" aria-label="Pin Careerwill">★</button>
-        <div class="logo-box">
-          <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/cw.png" alt="𝐂𝐀𝐑𝐄𝐄𝐑𝐖𝐈𝐋𝐋" class="logo-img" />
+      <a href="#careerwill" class="card" data-platform="careerwill" data-name="careerwill career will batches">
+        <div class="card-top-row">
+          <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/themouse0980-hue/nk-nexus/index.html/cw.png" alt="𝐂𝐀𝐑𝐄𝐄𝐑𝐖𝐈𝐋𝐋" class="logo-img" />
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="careerwill" title="Pin platform" aria-label="Pin Careerwill">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐂𝐀𝐑𝐄𝐄𝐑𝐖𝐈𝐋𝐋</span>
-        <span class="server-count-text" data-server-count="careerwill"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐂𝐀𝐑𝐄𝐄𝐑𝐖𝐈𝐋𝐋</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="careerwill"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
       <a href="#nklibrary" class="card" data-platform="nklibrary" data-name="nk library nk books notes pdf">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="nklibrary" title="Pin platform" aria-label="Pin NK's Library">★</button>
-        <div class="logo-box">
-          <span class="library-icon-text" aria-hidden="true">📚</span>
+        <div class="card-top-row">
+          <div class="logo-box">
+            <span class="library-icon-text" aria-hidden="true">📚</span>
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="nklibrary" title="Pin platform" aria-label="Pin NK's Library">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐍𝐊'𝐒 𝐋𝐈𝐁𝐑𝐀𝐑𝐘</span>
-        <span class="server-count-text" data-library-count></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐍𝐊'𝐒 𝐋𝐈𝐁𝐑𝐀𝐑𝐘</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-library-count></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
 
       <a href="#nkallmock" class="card" data-platform="nkallmock" data-name="nk all mock test typing pyq gk black book pareeksha kendra book question bank">
-        <span class="recent-badge">RECENT</span>
-        <button type="button" class="pin-btn" data-pin="nkallmock" title="Pin platform" aria-label="Pin NK All Mock">★</button>
-        <div class="logo-box">
-          <span class="library-icon-text" aria-hidden="true">🎯</span>
+        <div class="card-top-row">
+          <div class="logo-box">
+            <span class="library-icon-text" aria-hidden="true">🎯</span>
+          </div>
+          <div class="card-top-actions">
+            <span class="recent-badge">RECENT</span>
+            <button type="button" class="pin-btn" data-pin="nkallmock" title="Pin platform" aria-label="Pin NK All Mock">★</button>
+          </div>
         </div>
-        <span class="platform-name">𝐍𝐊 𝐀𝐋𝐋 𝐌𝐎𝐂𝐊</span>
-        <span class="server-count-text" data-server-count="nkallmock"></span>
+        <div class="card-body-row">
+          <span class="platform-name">𝐍𝐊 𝐀𝐋𝐋 𝐌𝐎𝐂𝐊</span>
+          <div class="card-meta-line">
+            <span class="status-pill" data-server-count="nkallmock"></span>
+            <span class="card-arrow-mini">↗</span>
+          </div>
+        </div>
       </a>
     </div>
 
@@ -1408,8 +1587,8 @@
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script>
-    // Cosmic Blue & Golden Aura Canvas
-    (function initCosmicBackground() {
+    // Subtle Golden & Olive Spotlight Canvas
+    (function initOliveSpotlightBackground() {
       const canvas = document.getElementById("solarBgCanvas");
       if (!canvas) return;
       const ctx = canvas.getContext("2d");
@@ -1433,47 +1612,26 @@
       resize();
       window.addEventListener("resize", resize, { passive: true });
 
-      const stars = Array.from({ length: 42 }, (_, i) => ({
-        x: ((i * 97) % 100) / 100,
-        y: ((i * 61) % 100) / 100,
-        r: (i % 3) * 0.65 + 0.8,
-        phase: i * 0.7
+      const motes = Array.from({ length: 24 }, (_, i) => ({
+        x: ((i * 83 + 17) % 100) / 100,
+        y: ((i * 53 + 29) % 100) / 100,
+        r: (i % 3) * 0.7 + 1.1,
+        phase: i * 0.85
       }));
 
       function drawFrame(now) {
         ctx.clearRect(0, 0, width, height);
-
         const isLight = document.body.classList.contains("light-mode");
-        const centerX = width * 0.5;
-        const centerY = height * 0.58;
 
-        const goldenBeam = ctx.createRadialGradient(
-          centerX, centerY, 8,
-          centerX, centerY, Math.max(140, Math.min(width, height) * 0.45)
-        );
-        if (isLight) {
-          goldenBeam.addColorStop(0, "rgba(245, 183, 0, 0.24)");
-          goldenBeam.addColorStop(0.5, "rgba(59, 130, 246, 0.10)");
-          goldenBeam.addColorStop(1, "rgba(59, 130, 246, 0)");
-        } else {
-          goldenBeam.addColorStop(0, "rgba(255, 224, 120, 0.34)");
-          goldenBeam.addColorStop(0.35, "rgba(56, 189, 248, 0.16)");
-          goldenBeam.addColorStop(1, "rgba(6, 17, 46, 0)");
-        }
-        ctx.fillStyle = goldenBeam;
-        ctx.beginPath();
-        ctx.arc(centerX, centerY, Math.max(140, Math.min(width, height) * 0.45), 0, Math.PI * 2);
-        ctx.fill();
-
-        stars.forEach((st) => {
-          const twinkle = reducedMotion
-            ? 0.65
-            : 0.35 + 0.45 * (0.5 + 0.5 * Math.sin(now * 0.002 + st.phase));
+        motes.forEach((m) => {
+          const pulse = reducedMotion
+            ? 0.35
+            : 0.14 + 0.22 * (0.5 + 0.5 * Math.sin(now * 0.0016 + m.phase));
           ctx.fillStyle = isLight
-            ? `rgba(30, 64, 175, ${twinkle * 0.35})`
-            : `rgba(224, 242, 254, ${twinkle})`;
+            ? `rgba(154, 91, 0, ${pulse * 0.45})`
+            : `rgba(245, 183, 0, ${pulse})`;
           ctx.beginPath();
-          ctx.arc(st.x * width, st.y * height, st.r, 0, Math.PI * 2);
+          ctx.arc(m.x * width, m.y * height, m.r, 0, Math.PI * 2);
           ctx.fill();
         });
 
@@ -1681,7 +1839,7 @@
         const count = PLATFORM_SERVERS[key]?.servers?.length || 0;
         const card = el.closest(".card");
         if (count === 0) {
-          el.textContent = "Coming Soon";
+          el.textContent = "🛠️ Coming Soon";
         } else {
           el.textContent = `${count} ${count === 1 ? "Server" : "Servers"}`;
         }
@@ -1732,6 +1890,7 @@
 
     refreshServerCounts();
 
+    // Theme Toggle
     const themeToggle = document.getElementById("themeToggle");
     const themeIcon = document.getElementById("themeIcon");
     const themeLabel = document.getElementById("themeLabel");
@@ -1742,11 +1901,11 @@
       if (isLight) {
         themeIcon.textContent = "🌙";
         themeLabel.textContent = "Dark";
-        if (metaTheme) metaTheme.setAttribute("content", "#eef4ff");
+        if (metaTheme) metaTheme.setAttribute("content", "#f4f3ec");
       } else {
         themeIcon.textContent = "☀️";
         themeLabel.textContent = "Light";
-        if (metaTheme) metaTheme.setAttribute("content", "#071330");
+        if (metaTheme) metaTheme.setAttribute("content", "#080c09");
       }
       try {
         localStorage.setItem("nk_theme_mode", isLight ? "light" : "dark");
@@ -1763,6 +1922,7 @@
       applyTheme(!document.body.classList.contains("light-mode"));
     });
 
+    // Toast Helper
     const toast = document.getElementById("toast");
     let toastTimer;
     function showToast(message) {
@@ -1774,6 +1934,7 @@
       }, 2200);
     }
 
+    // Share Button
     const shareSiteBtn = document.getElementById("shareSiteBtn");
     shareSiteBtn.addEventListener("click", async () => {
       const shareData = {
@@ -1797,10 +1958,39 @@
       }
     });
 
+    // Pin State + RECENT Platform + Last Used + Study Streak
     const platformGrid = document.getElementById("platformGrid");
     const cards = Array.from(platformGrid.querySelectorAll(".card"));
     const quickResume = document.getElementById("quickResume");
     const resumeText = document.getElementById("resumeText");
+    const streakBadge = document.getElementById("streakBadge");
+
+    function getStudyStreak() {
+      const today = new Date().toISOString().slice(0, 10);
+      try {
+        const stored = JSON.parse(localStorage.getItem("nk_study_streak") || "null");
+        if (!stored || !stored.lastDate) {
+          const fresh = { count: 1, lastDate: today };
+          localStorage.setItem("nk_study_streak", JSON.stringify(fresh));
+          return 1;
+        }
+        if (stored.lastDate === today) {
+          return Number(stored.count) || 1;
+        }
+        const prev = new Date(stored.lastDate + "T00:00:00");
+        const curr = new Date(today + "T00:00:00");
+        const diffDays = Math.round((curr - prev) / (1000 * 60 * 60 * 24));
+        const nextCount = diffDays === 1 ? (Number(stored.count) || 1) + 1 : 1;
+        localStorage.setItem("nk_study_streak", JSON.stringify({ count: nextCount, lastDate: today }));
+        return nextCount;
+      } catch (_) {
+        return 1;
+      }
+    }
+
+    if (streakBadge) {
+      streakBadge.textContent = `🔥 Day ${getStudyStreak()}`;
+    }
 
     function getPinnedPlatforms() {
       try {
@@ -1931,6 +2121,7 @@
       showToast(`All the best! Opening ${last?.title || "class"}...`);
     });
 
+    // Search Filter
     const searchInput = document.getElementById("platformSearch");
     const clearBtn = document.getElementById("clearSearch");
     const noResult = document.getElementById("noResult");
@@ -1959,6 +2150,7 @@
       searchInput.focus();
     });
 
+    // Server Desk Modal Controls
     const serverModal = document.getElementById("serverModal");
     const modalLogo = document.getElementById("modalLogo");
     const modalTitle = document.getElementById("modalTitle");
@@ -2136,6 +2328,7 @@
       if (e.target === serverModal) closeServerModal();
     });
 
+    // NK's Library Modal Controls
     const libraryModal = document.getElementById("libraryModal");
     const libraryClose = document.getElementById("libraryClose");
     const libSearch = document.getElementById("libSearch");
@@ -2263,6 +2456,7 @@
       });
     });
 
+    // Initial Render
     applyPinOrderAndState();
     renderRecentBadge();
     renderLastUsed();
